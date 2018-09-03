@@ -3,9 +3,9 @@ _**Access Permissions**_
 We will have AccessPermissions created in the admin panel (cpanel.easygaadi.com) . These AccessPermissions are assigned with create, read, update and delete(CRUD) operations to the menus available in the UI(ERP module). An AccessPermissions can have access to more than one menu(Drivers, Trucks, Trips etc)
 
 The AccessPermissions schema will look like this 
-id:string
-name:string -- example value 'Driver Access'
-permissions:array -- ex [{'menu':'Drivers','access':'T,T,T,F'},{'menu':'Trucks','access':'T,F,T,T'}]
+`id:string`
+`name:string -- example value 'Driver Access'`
+`permissions:array -- ex [{'menu':'Drivers','access':'T,T,T,F'},{'menu':'Trucks','access':'T,F,T,T'}]`
 
 In the above the permissions array is describing that the role will have Add,Read,Update access for Drivers menu and Add,Update and Delete access to the Trucks menu.
 
